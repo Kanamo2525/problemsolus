@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProblemSolus - WORKSHEET : PROBLEM-SOLUTION FIT</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🎯 WORKSHEET : PROBLEM-SOLUTION FIT</h1>
+            <h2>Trouvez votre opportunité entrepreneuriale avec l'IA</h2>
+            <div class="info-bar">
+                <span><strong>Durée :</strong> 5 minutes</span>
+                <span><strong>Format :</strong> Binômes</span>
+                <span><strong>Objectif :</strong> Identifier une opportunité business viable</span>
+            </div>
+        </header>
+
+        <form id="worksheetForm" class="worksheet">
+            <!-- INFORMATIONS ÉQUIPE -->
+            <section class="section">
+                <h3>👥 INFORMATIONS ÉQUIPE</h3>
+                <div class="form-group">
+                    <label>Participant 1 :</label>
+                    <input type="text" name="participant1" placeholder="Nom du participant 1">
+                </div>
+                <div class="form-group">
+                    <label>Participant 2 :</label>
+                    <input type="text" name="participant2" placeholder="Nom du participant 2">
+                </div>
+                <div class="form-group">
+                    <label>Secteurs d'expérience/intérêt combinés :</label>
+                    <div class="checkbox-grid">
+                        <label><input type="checkbox" name="secteurs" value="commerce"> Commerce/Retail</label>
+                        <label><input type="checkbox" name="secteurs" value="sante"> Santé</label>
+                        <label><input type="checkbox" name="secteurs" value="education"> Éducation</label>
+                        <label><input type="checkbox" name="secteurs" value="finance"> Finance</label>
+                        <label><input type="checkbox" name="secteurs" value="immobilier"> Immobilier</label>
+                        <label><input type="checkbox" name="secteurs" value="restauration"> Restauration</label>
+                        <label><input type="checkbox" name="secteurs" value="services"> Services</label>
+                        <label><input type="checkbox" name="secteurs" value="industrie"> Industrie</label>
+                        <label><input type="checkbox" name="secteurs" value="tech"> Tech</label>
+                        <label><input type="checkbox" name="secteurs" value="autre"> Autre : <input type="text" name="secteurAutre" placeholder="Précisez"></label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ÉTAPE 1 : IDENTIFICATION DU PROBLÈME -->
+            <section class="section">
+                <h3>🔍 ÉTAPE 1 : IDENTIFICATION DU PROBLÈME</h3>
+                <div class="guide-question">
+                    <p><strong>Question guidée :</strong> <em>"Dans quel secteur observez-vous des tâches répétitives, coûteuses ou frustrantes ?"</em></p>
+                </div>
+                
+                <div class="form-group">
+                    <label>Secteur choisi :</label>
+                    <input type="text" name="secteurChoisi" placeholder="Secteur d'activité">
+                </div>
+                
+                <div class="form-group">
+                    <label>Problème observé :</label>
+                    <p class="template-text">Dans le secteur [SECTEUR], les [QUI] perdent du temps/argent à [QUOI] parce que [POURQUOI]</p>
+                    <textarea name="problemeObserve" rows="4" placeholder="Décrivez le problème observé..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label>✅ Validation rapide : Ce problème vous affecte personnellement ?</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="validationProbleme" value="oui"> Oui, je le vis régulièrement</label>
+                        <label><input type="radio" name="validationProbleme" value="observe"> Non, mais j'ai observé d'autres le vivre</label>
+                        <label><input type="radio" name="validationProbleme" value="supposition"> C'est basé sur des suppositions</label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ÉTAPE 2 : SOLUTION IA -->
+            <section class="section">
+                <h3>💡 ÉTAPE 2 : SOLUTION IA</h3>
+                <div class="guide-question">
+                    <p><strong>Question guidée :</strong> <em>"Comment l'IA pourrait-elle automatiser, accélérer ou améliorer ce processus ?"</em></p>
+                </div>
+                
+                <div class="form-group">
+                    <label>Technologies IA possibles :</label>
+                    <div class="checkbox-grid">
+                        <label><input type="checkbox" name="techIA" value="texte"> Traitement de texte (ChatGPT-like)</label>
+                        <label><input type="checkbox" name="techIA" value="images"> Analyse d'images</label>
+                        <label><input type="checkbox" name="techIA" value="vocal"> Reconnaissance vocale</label>
+                        <label><input type="checkbox" name="techIA" value="predictions"> Prédictions/Analytics</label>
+                        <label><input type="checkbox" name="techIA" value="automatisation"> Automatisation</label>
+                        <label><input type="checkbox" name="techIA" value="personnalisation"> Personnalisation</label>
+                        <label><input type="checkbox" name="techIA" value="autre"> Autre : <input type="text" name="techIAAutre" placeholder="Précisez"></label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Solution IA envisagée :</label>
+                    <p class="template-text">Une application qui utilise [TECHNOLOGIE IA] pour [ACTION] afin de [BÉNÉFICE]</p>
+                    <textarea name="solutionIA" rows="4" placeholder="Décrivez votre solution IA..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label>🎯 Différenciation : En quoi votre solution serait différente des alternatives existantes ?</label>
+                    <textarea name="differenciation" rows="3" placeholder="Votre avantage concurrentiel..."></textarea>
+                </div>
+            </section>
+
+            <!-- ÉTAPE 3 : PUBLIC CIBLE & MONÉTISATION -->
+            <section class="section">
+                <h3>👤 ÉTAPE 3 : PUBLIC CIBLE & MONÉTISATION</h3>
+                <div class="guide-question">
+                    <p><strong>Question guidée :</strong> <em>"Qui paierait pour résoudre ce problème et combien ?"</em></p>
+                </div>
+                
+                <div class="persona-grid">
+                    <div class="form-group">
+                        <label>Qui :</label>
+                        <input type="text" name="personaQui" placeholder="Type de client/utilisateur">
+                    </div>
+                    <div class="form-group">
+                        <label>Taille de l'entreprise/profil :</label>
+                        <input type="text" name="personaTaille" placeholder="PME, Grandes entreprises, particuliers...">
+                    </div>
+                    <div class="form-group">
+                        <label>Budget disponible :</label>
+                        <input type="text" name="personaBudget" placeholder="Budget estimé">
+                    </div>
+                    <div class="form-group">
+                        <label>Décideur (qui signe les chèques) :</label>
+                        <input type="text" name="personaDecideur" placeholder="Qui prend la décision d'achat">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Modèle de pricing envisagé :</label>
+                    <div class="pricing-options">
+                        <label><input type="radio" name="modelePricing" value="abonnement"> Abonnement mensuel : <input type="number" name="prixAbonnement" placeholder="0">€/mois</label>
+                        <label><input type="radio" name="modelePricing" value="usage"> Paiement à l'usage : <input type="number" name="prixUsage" placeholder="0">€ par <input type="text" name="uniteUsage" placeholder="unité"></label>
+                        <label><input type="radio" name="modelePricing" value="oneshot"> One-shot : <input type="number" name="prixOneshot" placeholder="0">€ par <input type="text" name="serviceOneshot" placeholder="service"></label>
+                        <label><input type="radio" name="modelePricing" value="freemium"> Freemium : gratuit + premium à <input type="number" name="prixFreemium" placeholder="0">€/mois</label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <h4>💰 Calcul rapide du marché :</h4>
+                    <div class="calcul-grid">
+                        <div>
+                            <label>Nombre de clients potentiels :</label>
+                            <input type="number" name="nbClients" id="nbClients" placeholder="0">
+                        </div>
+                        <div>
+                            <label>Prix moyen :</label>
+                            <input type="number" name="prixMoyen" id="prixMoyen" placeholder="0">€/mois
+                        </div>
+                        <div>
+                            <label>Taux d'adoption réaliste :</label>
+                            <input type="number" name="tauxAdoption" id="tauxAdoption" placeholder="0" max="100">%
+                        </div>
+                        <div>
+                            <label>Revenus potentiels :</label>
+                            <input type="number" name="revenus" id="revenus" readonly>€/mois
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ÉTAPE 4 : VALIDATION & PROCHAINES ÉTAPES -->
+            <section class="section">
+                <h3>✅ ÉTAPE 4 : VALIDATION & PROCHAINES ÉTAPES</h3>
+                <div class="guide-question">
+                    <p><strong>Plan de validation rapide :</strong> <em>"Comment pourriez-vous tester cette idée en moins d'une semaine ?"</em></p>
+                </div>
+                
+                <div class="form-group">
+                    <label>Actions concrètes :</label>
+                    <div class="checkbox-grid">
+                        <label><input type="checkbox" name="actions" value="interroger"> Interroger 10 personnes du secteur sur le problème</label>
+                        <label><input type="checkbox" name="actions" value="landing"> Créer une landing page de test</label>
+                        <label><input type="checkbox" name="actions" value="reseaux"> Poster sur LinkedIn/réseaux pour recueillir feedback</label>
+                        <label><input type="checkbox" name="actions" value="prospects"> Contacter directement des prospects potentiels</label>
+                        <label><input type="checkbox" name="actions" value="prototype"> Créer un prototype simple avec IA</label>
+                        <label><input type="checkbox" name="actions" value="autre"> Autre : <input type="text" name="autreAction" placeholder="Précisez"></label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>🚀 Première étape cette semaine :</label>
+                    <textarea name="premiereEtape" rows="3" placeholder="Quelle sera votre première action concrète ?"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label>⚠️ Plus gros risque identifié :</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="risque" value="douleur"> Le problème n'est pas assez douloureux</label>
+                        <label><input type="radio" name="risque" value="existe"> La solution existe déjà</label>
+                        <label><input type="radio" name="risque" value="marche"> Le marché est trop petit</label>
+                        <label><input type="radio" name="risque" value="technique"> Trop complexe techniquement</label>
+                        <label><input type="radio" name="risque" value="budget"> Budget insuffisant du public cible</label>
+                        <label><input type="radio" name="risque" value="autre"> Autre : <input type="text" name="autreRisque" placeholder="Précisez"></label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PRÉPARATION PITCH -->
+            <section class="section">
+                <h3>🎤 PRÉPARATION PITCH (30 secondes)</h3>
+                <div class="form-group">
+                    <label>Votre elevator pitch :</label>
+                    <p class="template-text">Nous résolvons le problème de [PROBLÈME] pour [QUI] grâce à [SOLUTION IA] ce qui permet de [BÉNÉFICE] pour [PRIX].</p>
+                    <textarea name="pitch" rows="4" placeholder="Rédigez votre pitch de 30 secondes..."></textarea>
+                </div>
+            </section>
+
+            <!-- AUTO-ÉVALUATION -->
+            <section class="section">
+                <h3>📊 AUTO-ÉVALUATION</h3>
+                <p>Sur une échelle de 1 à 5, évaluez votre idée :</p>
+                <div class="evaluation-table">
+                    <div class="eval-row">
+                        <label>Douleur du problème</label>
+                        <select name="evalDouleur" class="eval-score">
+                            <option value="">-</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                        <input type="text" name="justifDouleur" placeholder="Justification" class="eval-justif">
+                    </div>
+                    <div class="eval-row">
+                        <label>Facilité de la solution IA</label>
+                        <select name="evalFacilite" class="eval-score">
+                            <option value="">-</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                        <input type="text" name="justifFacilite" placeholder="Justification" class="eval-justif">
+                    </div>
+                    <div class="eval-row">
+                        <label>Taille du marché</label>
+                        <select name="evalMarche" class="eval-score">
+                            <option value="">-</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                        <input type="text" name="justifMarche" placeholder="Justification" class="eval-justif">
+                    </div>
+                    <div class="eval-row">
+                        <label>Capacité de paiement</label>
+                        <select name="evalPaiement" class="eval-score">
+                            <option value="">-</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                        <input type="text" name="justifPaiement" placeholder="Justification" class="eval-justif">
+                    </div>
+                    <div class="eval-row">
+                        <label>Votre motivation</label>
+                        <select name="evalMotivation" class="eval-score">
+                            <option value="">-</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                        <input type="text" name="justifMotivation" placeholder="Justification" class="eval-justif">
+                    </div>
+                </div>
+                
+                <div class="score-total">
+                    <strong>Score total : <span id="scoreTotal">0</span>/25</strong>
+                </div>
+                
+                <div id="interpretation" class="interpretation"></div>
+            </section>
+
+            <!-- NOTES LIBRES -->
+            <section class="section">
+                <h3>📝 NOTES LIBRES</h3>
+                <div class="form-group">
+                    <label>Espace pour vos réflexions, questions ou idées supplémentaires :</label>
+                    <textarea name="notes" rows="5" placeholder="Notez ici vos réflexions..."></textarea>
+                </div>
+            </section>
+
+            <div class="actions">
+                <button type="button" id="exportPdf" class="btn btn-secondary">📄 Exporter PDF</button>
+                <button type="button" id="saveProgress" class="btn btn-primary">💾 Sauvegarder</button>
+                <button type="button" id="loadProgress" class="btn btn-secondary">📂 Charger</button>
+                <button type="reset" class="btn btn-secondary">🔄 Réinitialiser</button>
+            </div>
+        </form>
+
+        <footer class="footer">
+            <div class="conseils">
+                <h4>💡 CONSEILS D'EXPERTS</h4>
+                <div class="conseils-grid">
+                    <div class="conseils-column">
+                        <h5>✅ Signaux verts :</h5>
+                        <ul>
+                            <li>Le problème vous énerve personnellement</li>
+                            <li>Vous connaissez au moins 5 personnes qui ont ce problème</li>
+                            <li>Les gens payent déjà des solutions imparfaites</li>
+                            <li>Vous pouvez créer un MVP en un weekend</li>
+                        </ul>
+                    </div>
+                    <div class="conseils-column">
+                        <h5>❌ Signaux rouges :</h5>
+                        <ul>
+                            <li>"C'est juste ChatGPT avec une interface différente"</li>
+                            <li>"Tout le monde est un client potentiel"</li>
+                            <li>"Personne ne fait ça actuellement"</li>
+                            <li>"Il faut juste que les gens changent leurs habitudes"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="ressources">
+                <h4>🚀 RESSOURCES POUR ALLER PLUS LOIN</h4>
+                <div class="ressources-grid">
+                    <div>
+                        <h5>Outils pour valider votre idée :</h5>
+                        <ul>
+                            <li><strong>Landing page :</strong> v0.dev + Vercel (gratuit)</li>
+                            <li><strong>Sondages :</strong> Typeform, Google Forms</li>
+                            <li><strong>Prototype IA :</strong> Bolt.new, Claude</li>
+                            <li><strong>Analytics :</strong> Google Analytics</li>
+                            <li><strong>Feedback :</strong> Reddit, LinkedIn, Discord communautés</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5>Communautés pour partager votre idée :</h5>
+                        <ul>
+                            <li>Indie Hackers français</li>
+                            <li>Discord du cours</li>
+                            <li>Product Hunt (pour le lancement)</li>
+                            <li>Slack/Discord sectoriels</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="rappel">
+                <p><strong>🎯 Rappel :</strong> L'objectif n'est pas d'avoir l'idée parfaite, mais d'identifier une direction prometteuse à explorer avec l'IA !</p>
+            </div>
+            
+            <div class="copyright">
+                <p><em>© 2025 - Cours Vibe Coding & Entrepreneuriat | Version 1.0</em></p>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
